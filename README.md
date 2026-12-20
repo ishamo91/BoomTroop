@@ -1,2 +1,3 @@
-# BoomTroop
-Boomtroop is an endless portrait action-strategy game for Android and web, made in Unity 6. Hold to fire a cannon, grow a tiny army through multiplier, Plasma and Titan gates, and destroy enemy towers across procedurally generated levels with endless upgrades.
+Boomtroop: Tactical Brigade is a one-touch mobile action-strategy game built in Unity 6 (URP). You control a wheeled cannon: hold to fire a stream of runners, drag to aim, and steer your army through gates that multiply, add, subtract, or turn them into Plasma gunners and giant Titans. Destroy each stage's tower, drive forward and keep going. Levels are generated endlessly from a seed, with a sawtooth difficulty curve and endless upgrades that keep your Army Power in step.
+
+Platforms: Android and WebGL. Engine: Unity 6.6. 
